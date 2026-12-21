@@ -39,3 +39,7 @@ A specific one-lemonade cause, an absurd accumulated total counted in
 a cold taking-stock voice, and the bleak final image of the dog
 accepting warm water deliver the fastest laugh with the strongest
 closing beat.
+
+Revision (2026-12-21, editor): re-ran `main.py` into a temporary
+output directory and confirmed `entry.txt` is still exactly 138
+characters, one line, no trailing newline; entry text unchanged.
